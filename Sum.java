@@ -6,6 +6,6 @@ public class Sum
      {
         int a=2,b=4;
         System.out.println(a+b);
-        System.out.println("sum is div wala");
+        System.out.println("sum is git wala");
      }
 }
