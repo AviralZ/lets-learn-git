@@ -1,4 +1,4 @@
-import java.util.*;
+package learngit;
 public class Sum
 {
 
